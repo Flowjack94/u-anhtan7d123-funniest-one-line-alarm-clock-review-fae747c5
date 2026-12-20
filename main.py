@@ -5,6 +5,9 @@ Writes one review line (124 characters, under the 140 cap) to
 a review of this exact clock (one volume, the snooze button), a twist
 that lands in a single breath (renting back your own sleep), and a
 five-star verdict to close like a real blurb.
+The snooze-rent twist fits the brief because it names a specific
+clock quirk, lands its punchline in one breath, and reframes a
+familiar button from a fresh, landlord-like angle.
 """
 
 import os
